@@ -1,5 +1,3 @@
-# Configuration
-
 All configuration is done in NetBox's `configuration.py` under `PLUGINS_CONFIG`.
 
 ## Full Example

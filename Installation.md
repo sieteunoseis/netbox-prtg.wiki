@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 
 - NetBox 4.0.0 or higher

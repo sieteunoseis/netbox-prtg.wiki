@@ -1,5 +1,3 @@
-# Virtual Chassis Support
-
 The plugin provides special handling for devices that are members of a Virtual Chassis (VC), allowing you to monitor an entire switch stack as a single PRTG device.
 
 ## How It Works

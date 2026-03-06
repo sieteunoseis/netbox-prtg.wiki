@@ -1,5 +1,3 @@
-# Export to PRTG
-
 The plugin allows you to create devices in PRTG directly from NetBox when a device is not yet being monitored.
 
 ## How It Works

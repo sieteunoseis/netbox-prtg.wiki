@@ -1,5 +1,3 @@
-# API Endpoints
-
 ## Plugin URL Routes
 
 | Path | Method | Description |

@@ -1,5 +1,3 @@
-# NetBox PRTG Plugin
-
 A NetBox plugin that displays [PRTG Network Monitor](https://www.paessler.com/prtg) status on Device and Virtual Machine detail pages.
 
 ![NetBox Version](https://img.shields.io/badge/NetBox-4.0+-blue) ![Python Version](https://img.shields.io/badge/Python-3.10+-green) [![PyPI](https://img.shields.io/pypi/v/netbox-prtg)](https://pypi.org/project/netbox-prtg/)

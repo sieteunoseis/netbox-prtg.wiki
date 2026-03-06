@@ -1,5 +1,3 @@
-# Dashboard Widget
-
 The plugin includes a NetBox dashboard widget that displays aggregate PRTG sensor status across your entire PRTG instance.
 
 ## Adding the Widget

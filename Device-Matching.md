@@ -1,5 +1,3 @@
-# Device Matching
-
 The plugin uses a three-tier matching strategy to find the corresponding PRTG device for a NetBox device or VM.
 
 ## Matching Priority

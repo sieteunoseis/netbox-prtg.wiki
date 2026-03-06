@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Common Issues
 
 ### "PRTG not configured" error on device tab
